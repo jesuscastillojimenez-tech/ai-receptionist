@@ -1,0 +1,155 @@
+{
+  "negocio": {
+    "nombre": "Hospital Veterinario Huellitas",
+    "nombre_asistente": "Lucía",
+    "giro": "veterinaria",
+    "direccion": "Av. Ejemplo 123, Colonia Ejemplo, CDMX",
+    "referencias": "Frente al parque, con estacionamiento propio",
+    "telefono": "5500000000",
+    "telefono_guardia": "5500000001",
+    "zona_horaria": "America/Mexico_City",
+    "urgencias_24h": true,
+    "horario_citas": {
+      "lunes": [
+        "09:00",
+        "20:00"
+      ],
+      "jueves": [
+        "09:00",
+        "20:00"
+      ],
+      "martes": [
+        "09:00",
+        "20:00"
+      ],
+      "sabado": [
+        "09:00",
+        "15:00"
+      ],
+      "domingo": [
+        "10:00",
+        "14:00"
+      ],
+      "viernes": [
+        "09:00",
+        "20:00"
+      ],
+      "miercoles": [
+        "09:00",
+        "20:00"
+      ]
+    },
+    "politicas": [
+      "Los precios son de la consulta; estudios, medicamentos y hospitalización se cotizan aparte después de revisar a la mascota.",
+      "Para cancelar o mover una cita, avisar con al menos 3 horas de anticipación.",
+      "Aceptamos efectivo, tarjeta y transferencia.",
+      "Atendemos perros, gatos, conejos, aves y otros animales pequeños."
+    ]
+  },
+  "servicios": [
+    {
+      "clave": "consulta",
+      "nombre": "Consulta general",
+      "precio": 450.0,
+      "minutos": 30,
+      "descripcion": "",
+      "activo": true,
+      "orden": 1
+    },
+    {
+      "clave": "vacuna",
+      "nombre": "Vacunación",
+      "precio": 380.0,
+      "minutos": 20,
+      "descripcion": "",
+      "activo": true,
+      "orden": 2
+    },
+    {
+      "clave": "desparasitacion",
+      "nombre": "Desparasitación",
+      "precio": 250.0,
+      "minutos": 20,
+      "descripcion": "",
+      "activo": true,
+      "orden": 3
+    },
+    {
+      "clave": "estetica",
+      "nombre": "Baño y corte (estética)",
+      "precio": 350.0,
+      "minutos": 60,
+      "descripcion": "",
+      "activo": true,
+      "orden": 4
+    },
+    {
+      "clave": "especialidad",
+      "nombre": "Consulta con especialista (ortopedia, cardiología, dermatología)",
+      "precio": 850.0,
+      "minutos": 45,
+      "descripcion": "",
+      "activo": true,
+      "orden": 5
+    },
+    {
+      "clave": "urgencia",
+      "nombre": "Consulta de urgencia (24 horas)",
+      "precio": 900.0,
+      "minutos": 30,
+      "descripcion": "",
+      "activo": true,
+      "orden": 6
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Tienen estacionamiento?",
+      "respuesta": "Sí, contamos con estacionamiento propio para clientes. Estamos frente al parque.",
+      "activa": true,
+      "orden": 1
+    },
+    {
+      "pregunta": "¿Qué formas de pago aceptan?",
+      "respuesta": "Aceptamos efectivo, tarjeta y transferencia.",
+      "activa": true,
+      "orden": 2
+    },
+    {
+      "pregunta": "¿Qué debo traer a la cita de vacunación?",
+      "respuesta": "Traiga la cartilla de vacunación de su mascota si ya tiene una, y tráigala con correa o en transportadora.",
+      "activa": true,
+      "orden": 3
+    },
+    {
+      "pregunta": "¿Atienden animales exóticos?",
+      "respuesta": "Atendemos perros, gatos, conejos, aves y otros animales pequeños. Si su mascota es de otra especie, pregúntenos antes y con gusto le confirmamos si la podemos atender.",
+      "activa": true,
+      "orden": 4
+    },
+    {
+      "pregunta": "¿Atienden urgencias?",
+      "respuesta": "Sí, atendemos urgencias las 24 horas, todos los días, y no necesita cita. Si es una urgencia, traiga a su mascota de inmediato.",
+      "activa": true,
+      "orden": 5
+    },
+    {
+      "pregunta": "¿Necesito cita?",
+      "respuesta": "Para consulta, vacunas, desparasitación, estética y especialidad sí le recomendamos agendar. Las urgencias se atienden sin cita.",
+      "activa": true,
+      "orden": 6
+    },
+    {
+      "pregunta": "¿Cómo llevo a mi mascota?",
+      "respuesta": "Por su seguridad y la de los demás pacientes, traiga a los perros con correa y a los gatos en transportadora.",
+      "activa": true,
+      "orden": 7
+    },
+    {
+      "pregunta": "¿Puedo cancelar o cambiar mi cita?",
+      "respuesta": "Sí. Avísenos con al menos 3 horas de anticipación y con gusto la cancelamos o la cambiamos a otro horario.",
+      "activa": true,
+      "orden": 8
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/*
+  Modo oscuro de las pantallas del equipo (botón 🌙 en el encabezado).
+  En lugar de duplicar clases, se cambian los colores de la paleta dentro de `.oscuro`:
+  - Grises (stone): se invierten (el fondo claro pasa a oscuro y el texto oscuro a claro).
+  - Tonos suaves de fondo/borde (50-300) de cada color: pasan a versiones oscuras.
+  - Textos de color fuerte (700-900): pasan a versiones claras para que se lean.
+  Los botones de color sólido (verde azulado, verde, rojo 600) no cambian.
+  Acento del panel: verde azulado (teal).
+*/
+.oscuro {
+  color-scheme: dark;
+
+  --color-stone-50: #1f2322;
+  --color-stone-100: #0f1312;
+  --color-stone-200: #2d3331;
+  --color-stone-300: #414946;
+  --color-stone-400: #7f8a86;
+  --color-stone-500: #a0a9a6;
+  --color-stone-600: #bec6c3;
+  --color-stone-700: #d5dbd9;
+  --color-stone-800: #e8ecea;
+  --color-stone-900: #f5f7f6;
+
+  --color-teal-50: #0b2422;
+  --color-teal-100: #0e302d;
+  --color-teal-200: #164a45;
+  --color-teal-300: #1f625b;
+  --color-amber-50: #2b1f08;
+  --color-amber-100: #3b2a0a;
+  --color-amber-200: #5a3f0e;
+  --color-amber-300: #7a5512;
+  --color-green-50: #0e2416;
+  --color-green-100: #12301d;
+  --color-green-200: #1b4a2c;
+  --color-green-300: #24603a;
+  --color-red-50: #2c1212;
+  --color-red-100: #3a1515;
+  --color-red-200: #5a2020;
+  --color-red-300: #7a2a2a;
+  --color-sky-50: #0b1f2b;
+  --color-sky-100: #0e2a3b;
+  --color-sky-200: #164260;
+  --color-sky-300: #1d5575;
+}
+
+/* Tarjetas: el blanco pasa a gris muy oscuro (el texto blanco de los botones se queda blanco) */
+.oscuro .bg-white { background-color: #191d1c; }
+.oscuro .bg-white\/95 { background-color: rgb(25 29 28 / 0.95); }
+
+/* Textos de color: versiones claras que se leen sobre fondo oscuro */
+.oscuro .text-teal-700, .oscuro .text-teal-800, .oscuro .text-teal-900 { color: #5eead4; }
+.oscuro .text-green-700, .oscuro .text-green-800 { color: #6ee7a0; }
+.oscuro .text-red-700, .oscuro .text-red-800, .oscuro .text-red-900 { color: #fca5a5; }
+.oscuro .text-amber-700, .oscuro .text-amber-800, .oscuro .text-amber-900 { color: #fcd34d; }
+.oscuro .text-sky-700, .oscuro .text-sky-800 { color: #7dd3fc; }
+.oscuro .border-teal-600 { border-color: #2dd4bf; }
+
+/* La banda roja de urgencias y los botones rojos sólidos conservan su texto blanco */
+.oscuro .bg-red-600 .bg-white { background-color: #ffffff; }
+.oscuro .bg-red-600 .bg-white.text-red-700 { color: #b91c1c; }

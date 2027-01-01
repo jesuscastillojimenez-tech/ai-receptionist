@@ -1,0 +1,35 @@
+# Llaves y contraseñas: NUNCA se suben (cada carpeta tiene su .env.example sin valores)
+.env
+.env.*
+!.env.example
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Modelos de voz (pesan cientos de MB; se descargan de nuevo)
+voz/modelos/
+
+# Grabaciones, registros y datos locales
+voz/registros/
+datos/
+*.log
+*.wav
+*.webm
+*.pcm
+*.mp3
+
+# Windows
+Thumbs.db
+desktop.ini

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>Llamada · Recepcionista virtual</title>
+<link rel="stylesheet" href="/estatico/llamada.css">
+</head>
+<body>
+<main class="telefono">
+  <header class="encabezado">
+    <span class="etiqueta">Llamada de demostración</span>
+    <h1 id="negocio">Recepcionista virtual</h1>
+    <p id="asistente" class="suave">Toque “Llamar”, permita el micrófono y hable como si fuera un cliente.</p>
+  </header>
+
+  <section class="estado">
+    <div id="estado" class="pastilla" data-fase="cargando">
+      <span class="punto" aria-hidden="true"></span>
+      <span id="estado-texto">Preparando la voz…</span>
+    </div>
+    <div id="cronometro" class="cronometro" aria-label="Duración de la llamada">00:00</div>
+  </section>
+
+  <div id="aviso" class="aviso" role="alert" hidden></div>
+
+  <section id="platica" class="platica" aria-live="polite">
+    <div id="vacio" class="vacio">
+      <p>Pruebe con frases como:</p>
+      <ul>
+        <li>“Quiero vacunar a mi gato el sábado en la mañana.”</li>
+        <li>“¿Cuánto cuesta la consulta?”</li>
+        <li>“Mi perro se comió veneno para ratas.”</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="resumen" class="resumen" hidden>
+    <h2>Resumen de la llamada</h2>
+    <p id="resumen-texto"></p>
+  </section>
+
+  <footer class="controles">
+    <div class="nivel" aria-hidden="true"><span id="nivel"></span></div>
+    <button id="boton" class="boton llamar" type="button" disabled>Llamar</button>
+    <p class="nota">Asistente virtual. La llamada puede grabarse.</p>
+  </footer>
+</main>
+
+<div id="transferencia" class="transferencia" hidden>
+  <div class="transferencia-caja" role="dialog" aria-labelledby="transferencia-titulo">
+    <div class="transferencia-icono" aria-hidden="true"></div>
+    <h2 id="transferencia-titulo">Pasando la llamada al médico de guardia</h2>
+    <a id="transferencia-telefono" class="telefono-grande" href="#"></a>
+    <p class="suave">En una llamada real aquí se enlazaría con este número.</p>
+    <button id="transferencia-cerrar" class="boton secundario" type="button">Cerrar</button>
+  </div>
+</div>
+
+<script src="/estatico/llamada.js"></script>
+</body>
+</html>

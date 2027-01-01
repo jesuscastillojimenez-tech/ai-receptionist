@@ -1,0 +1,233 @@
+:root {
+  --tinta: #17212b;
+  --suave: #52606d;
+  --fondo: #f5f7fa;
+  --acento: #0f766e;
+  --acento-claro: #ccfbf1;
+  --borde: #dde3ea;
+  --verde: #16a34a;
+  --rojo: #dc2626;
+  --ambar: #d97706;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--tinta);
+  background: var(--fondo);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.telefono {
+  display: flex;
+  flex-direction: column;
+  max-width: 640px;
+  height: 100%;
+  height: 100dvh;
+  margin: 0 auto;
+  padding: 16px 16px 0;
+  padding-top: max(16px, env(safe-area-inset-top));
+}
+
+.encabezado { text-align: center; }
+
+.etiqueta {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--acento);
+  font-weight: 600;
+}
+
+h1 { font-size: 24px; line-height: 1.2; margin: 6px 0 4px; }
+
+.suave { color: var(--suave); margin: 0; line-height: 1.45; font-size: 15px; }
+
+.estado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0 10px;
+}
+
+.pastilla {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--borde);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.punto { width: 10px; height: 10px; border-radius: 50%; background: #9aa5b1; }
+
+.pastilla[data-fase="escuchando"] .punto { background: var(--verde); }
+.pastilla[data-fase="oyendo"] .punto { background: var(--verde); animation: latido .8s ease-in-out infinite; }
+.pastilla[data-fase="pensando"] .punto { background: var(--ambar); animation: latido 1.2s ease-in-out infinite; }
+.pastilla[data-fase="hablando"] .punto { background: var(--acento); animation: latido .6s ease-in-out infinite; }
+.pastilla[data-fase="conectando"] .punto { background: var(--ambar); }
+.pastilla[data-fase="error"] .punto { background: var(--rojo); }
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.6); opacity: .6; }
+}
+
+.cronometro {
+  font-variant-numeric: tabular-nums;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--suave);
+}
+
+.aviso {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.platica {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 2px 12px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vacio {
+  margin: auto 0;
+  color: var(--suave);
+  background: #fff;
+  border: 1px dashed var(--borde);
+  border-radius: 14px;
+  padding: 14px 18px;
+  font-size: 15px;
+}
+
+.vacio p { margin: 0 0 6px; }
+.vacio ul { margin: 0; padding-left: 18px; line-height: 1.6; font-style: italic; }
+
+.fila { display: flex; flex-direction: column; max-width: 85%; }
+.fila.persona { align-self: flex-end; align-items: flex-end; }
+.fila.recepcionista { align-self: flex-start; align-items: flex-start; }
+
+.quien { font-size: 12px; color: var(--suave); margin: 0 6px 3px; }
+
+.burbuja {
+  padding: 10px 14px;
+  border-radius: 18px;
+  line-height: 1.45;
+  font-size: 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.persona .burbuja { background: var(--acento); color: #fff; border-bottom-right-radius: 6px; }
+.recepcionista .burbuja { background: #fff; border: 1px solid var(--borde); border-bottom-left-radius: 6px; }
+.burbuja.esperando { opacity: .6; font-style: italic; }
+.burbuja.problema { border-color: #fed7aa; background: #fff7ed; }
+
+.tiempos { font-size: 12px; color: var(--suave); margin: 4px 6px 0; font-variant-numeric: tabular-nums; }
+
+.resumen {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--acento);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin: 6px 0 10px;
+}
+
+.resumen h2 { font-size: 15px; margin: 0 0 6px; }
+.resumen p { margin: 0; line-height: 1.5; }
+
+.controles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0 16px;
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--borde);
+  background: var(--fondo);
+}
+
+.nivel { width: 160px; height: 4px; border-radius: 2px; background: var(--borde); overflow: hidden; }
+.nivel span { display: block; height: 100%; width: 0; background: var(--verde); transition: width 80ms linear; }
+
+.boton {
+  width: 100%;
+  max-width: 340px;
+  min-height: 64px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 6px 18px rgba(23, 33, 43, .15);
+}
+
+.boton:disabled { opacity: .5; cursor: default; }
+.boton.llamar { background: var(--verde); }
+.boton.colgar { background: var(--rojo); }
+.boton.secundario { background: #fff; color: var(--tinta); border: 1px solid var(--borde); min-height: 52px; font-size: 18px; box-shadow: none; }
+
+.nota { margin: 0; font-size: 12px; color: var(--suave); }
+
+.transferencia {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 118, 110, .96);
+  color: #fff;
+  z-index: 10;
+}
+
+.transferencia[hidden] { display: none; }
+
+.transferencia-caja { text-align: center; max-width: 420px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.transferencia-caja h2 { font-size: 28px; line-height: 1.25; margin: 0; }
+.transferencia-caja .suave { color: var(--acento-claro); }
+
+.transferencia-icono {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  animation: latido 1.2s ease-in-out infinite;
+}
+
+.telefono-grande {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  color: #fff;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 700px) {
+  .telefono { padding-top: 32px; }
+  h1 { font-size: 28px; }
+}

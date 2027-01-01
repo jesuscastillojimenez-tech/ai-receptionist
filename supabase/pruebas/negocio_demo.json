@@ -1,0 +1,34 @@
+{
+  "nombre": "Hospital Veterinario Huellitas",
+  "nombre_asistente": "Lucía",
+  "es_demo": true,
+  "direccion": "Av. Ejemplo 123, Colonia Ejemplo, CDMX",
+  "referencias": "Frente al parque, con estacionamiento propio",
+  "telefono_humano": "5500000000",
+  "whatsapp_avisos_personal": "",
+  "zona_horaria": "America/Mexico_City",
+  "urgencias_24h": true,
+  "horario_citas": {
+    "lunes": ["09:00", "20:00"],
+    "martes": ["09:00", "20:00"],
+    "miercoles": ["09:00", "20:00"],
+    "jueves": ["09:00", "20:00"],
+    "viernes": ["09:00", "20:00"],
+    "sabado": ["09:00", "15:00"],
+    "domingo": ["10:00", "14:00"]
+  },
+  "servicios": [
+    {"clave": "consulta", "nombre": "Consulta general", "precio": 450, "minutos": 30},
+    {"clave": "vacuna", "nombre": "Vacunación", "precio": 380, "minutos": 20},
+    {"clave": "desparasitacion", "nombre": "Desparasitación", "precio": 250, "minutos": 20},
+    {"clave": "estetica", "nombre": "Baño y corte (estética)", "precio": 350, "minutos": 60},
+    {"clave": "especialidad", "nombre": "Consulta con especialista (ortopedia, cardiología, dermatología)", "precio": 850, "minutos": 45},
+    {"clave": "urgencia", "nombre": "Consulta de urgencia (24 horas)", "precio": 900, "minutos": 30}
+  ],
+  "politicas": [
+    "Los precios son de la consulta; estudios, medicamentos y hospitalización se cotizan aparte después de revisar a la mascota.",
+    "Para cancelar o mover una cita, avisar con al menos 3 horas de anticipación.",
+    "Aceptamos efectivo, tarjeta y transferencia.",
+    "Atendemos perros, gatos, conejos, aves y otros animales pequeños."
+  ]
+}

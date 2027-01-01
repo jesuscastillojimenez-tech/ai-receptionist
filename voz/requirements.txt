@@ -1,0 +1,35 @@
+# Servicio de voz (Python 3.14). Instalar con:
+#   py -3.14 -m venv .venv
+#   .venv\Scripts\python -m pip install -r requirements.txt
+
+# Servidor
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+httpx==0.29.0
+
+# Audio
+numpy==2.5.5
+soundfile==0.14.0
+av==19.0.2
+
+# Escuchar: Whisper con faster-whisper.
+# ctranslate2 se fija en 4.9.0: en esta laptop el "Control inteligente de aplicaciones" de Windows bloquea la DLL de
+# 4.9.1 y la de 4.7.1 (sin firma ni reputación). 4.9.0 y 4.8.5 sí cargan. Ver NOTAS.md.
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+tokenizers==0.23.3
+huggingface-hub==2.5.0
+
+# Hablar: Kokoro (ONNX, CPU) con espeak-ng empaquetado (no se instala nada en el sistema)
+kokoro-onnx==0.4.7
+onnxruntime==1.32.0
+phonemizer-fork==3.3.1
+espeakng-loader==0.2.4
+
+# Pruebas
+pytest==9.2.0
+
+# Llamada con Gemini Live (Fase 2)
+google-genai==2.31.0
